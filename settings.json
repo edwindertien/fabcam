@@ -1,0 +1,21 @@
+{
+  "touch": {
+    "x_min": 737,
+    "x_max": 3450,
+    "y_min": 523,
+    "y_max": 3630,
+    "x_inverted": true,
+    "y_inverted": true,
+    "axes_swapped": true
+  },
+  "camera": {
+    "capture_resolution": "1296x972",
+    "rotation": 0,
+    "quality": 90
+  },
+  "sync": {
+    "method": "rsync",
+    "host": "",
+    "remote_path": "/home/pi/photos"
+  }
+}
